@@ -1,0 +1,7 @@
+/* Injected styles for the extension */
+
+.audio-downloader-highlight {
+    outline: 3px solid #4CAF50 !important;
+    box-shadow: 0 0 10px rgba(76, 175, 80, 0.5) !important;
+    cursor: crosshair !important;
+}
